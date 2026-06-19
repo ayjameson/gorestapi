@@ -1,0 +1,9 @@
+version: "1"
+packages:
+  - path: "db"
+    name: "db"
+    engine: "postgresql"
+    schema: "db/schema.sql"
+    queries: "db/queries.sql"
+    emit_json_tags: true
+    emit_db_tags: true
